@@ -1,0 +1,22 @@
+# Business Dreams
+
+> Independent digital marketing agency based in Pashan, Pune, India.
+
+## Services
+Google Business Profile management, local SEO, business websites, AEO (Answer Engine Optimization), GEO (Generative Engine Optimization), social media, advertising and branding.
+
+## Pages
+- [Home](index.html)
+- [About](about.html)
+- [Services](services.html)
+- [Projects](projects.html)
+- [Journal](blog.html)
+- [Contact](contact.html)
+
+## Contact
+Telephone: +91 9044794479
+Email: mybusinessdreams1@gmail.com
+Location: Pashan, Pune, Maharashtra, India.
+
+## Important
+No guaranteed rankings, AI citations, lead volumes or commercial outcomes. llms.txt is an optional text summary, not a search-ranking requirement.
