@@ -4,14 +4,14 @@ Business Dreams is a digital agency based in Pashan, Pune, serving Pune, Mumbai,
 
 Contact: hello@businessdreams.in | +91 9044794479 | +91 9762926182
 
-- [Google Business Profile Management](https://mybusinessdreams1.github.io/businessdreams-website/services/google-business-profile-management-pune.html)
-- [Local & Technical SEO](https://mybusinessdreams1.github.io/businessdreams-website/services/local-seo-pune.html)
-- [Business Website Development](https://mybusinessdreams1.github.io/businessdreams-website/services/business-website-development-pune.html)
-- [AEO, GEO & AI Search Readiness](https://mybusinessdreams1.github.io/businessdreams-website/services/aeo-geo-ai-search.html)
-- [Social Media & Creative Design](https://mybusinessdreams1.github.io/businessdreams-website/services/social-media-creative-design.html)
-- [Branding & Review Response Support](https://mybusinessdreams1.github.io/businessdreams-website/services/branding-review-management.html)
-- [Client projects](https://mybusinessdreams1.github.io/businessdreams-website/projects.html)
-- [Business insights](https://mybusinessdreams1.github.io/businessdreams-website/blog.html)
-- [Contact](https://mybusinessdreams1.github.io/businessdreams-website/contact.html)
+- [Google Business Profile Management](https://businessdreams.in/services/google-business-profile-management-pune.html)
+- [Local & Technical SEO](https://businessdreams.in/services/local-seo-pune.html)
+- [Business Website Development](https://businessdreams.in/services/business-website-development-pune.html)
+- [AEO, GEO & AI Search Readiness](https://businessdreams.in/services/aeo-geo-ai-search.html)
+- [Social Media & Creative Design](https://businessdreams.in/services/social-media-creative-design.html)
+- [Branding & Review Response Support](https://businessdreams.in/services/branding-review-management.html)
+- [Client projects](https://businessdreams.in/projects.html)
+- [Business insights](https://businessdreams.in/blog.html)
+- [Contact](https://businessdreams.in/contact.html)
 
 These links describe published business information. This file does not guarantee indexing or AI citations.

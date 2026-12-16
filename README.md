@@ -12,7 +12,7 @@ Ready-to-upload static website. English is the only page language.
 6. Wait for the GitHub Pages deployment to finish, then open the website and check the contact links.
 
 The canonical address and sitemap retain the address configured in the supplied website:
-https://mybusinessdreams1.github.io/businessdreams-website/
+https://businessdreams.in/
 
 ## Update contact details or add an article later
 
